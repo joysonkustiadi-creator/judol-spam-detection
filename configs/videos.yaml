@@ -1,0 +1,63 @@
+# Pilot video shortlist.
+# Fill in real video IDs (the part after "v=" in a YouTube URL).
+# channel_type must be one of: gaming, news, entertainment, regional, government, other
+# Aim for at least 5 channel types and 10-15 videos in total.
+
+collection:
+  max_comments_per_video: 500   # top-level threads per video (1 quota unit per 100)
+  order: relevance
+  include_replies: all
+
+videos:
+  # gaming (trending ID Gaming, 2026-11-18)
+  - video_id: MaUcNWLyStg
+    channel_type: gaming
+    note: "trending ID Gaming #1 on 2026-11-18"
+  - video_id: -fcMjtbtA4I
+    channel_type: gaming
+    note: "trending ID Gaming #2 on 2026-11-18"
+  - video_id: RNdnaMnlr8c
+    channel_type: gaming
+    note: "trending ID Gaming #17 on 2026-11-18, esports"
+  - video_id: XTWvq30Fshc
+    channel_type: gaming
+    note: "trending ID Gaming #36 on 2026-11-18"
+  - video_id: EDEQgQE2U2k
+    channel_type: gaming
+    note: "trending ID Gaming #34 on 2026-11-18"
+  # news (trending ID News & Politics, 2026-11-18)
+  - video_id: gFSgK6j718U
+    channel_type: news
+    note: "trending ID News #8 on 2026-11-18, mainstream outlet"
+  - video_id: eXtbX4WdSFg
+    channel_type: news
+    note: "trending ID News #9 on 2026-11-18"
+  - video_id: IcZTkEhahVw
+    channel_type: news
+    note: "trending ID News #5 on 2026-11-18, shorts"
+  # entertainment (trending ID Entertainment/Comedy, 2026-11-18)
+  - video_id: ptn-f9fnFK0
+    channel_type: entertainment
+    note: "trending ID Entertainment #1 on 2026-11-18"
+  - video_id: EUgrYerCtIU
+    channel_type: entertainment
+    note: "trending ID Comedy #4 on 2026-11-18"
+  - video_id: vw0f5LIic68
+    channel_type: entertainment
+    note: "trending ID Entertainment #9 on 2026-11-18, shorts"
+  - video_id: 20IXekzqAQw
+    channel_type: entertainment
+    note: "trending ID Entertainment #4 on 2026-11-18, shorts"
+  # added by hand: replace PASTE_ID with real IDs
+  - video_id: PASTE_ID
+    channel_type: regional
+    note: "manual, regional creator"
+  - video_id: PASTE_ID
+    channel_type: regional
+    note: "manual, regional creator"
+  - video_id: PASTE_ID
+    channel_type: government
+    note: "manual, government agency channel"
+  - video_id: PASTE_ID
+    channel_type: government
+    note: "manual, government agency channel"

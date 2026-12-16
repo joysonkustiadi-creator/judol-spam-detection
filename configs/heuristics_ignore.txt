@@ -1,0 +1,9 @@
+# Site-like tokens that are NOT gambling sites (creator names, normal words, insults).
+# One token per line, lowercase, as printed by the diagnose script. Lines starting with # are ignored.
+# These only stop a token from raising the candidate score; they never decide a label.
+auron79gold
+npc707
+h3ro
+jkt48
+t0l0l
+d0ng0

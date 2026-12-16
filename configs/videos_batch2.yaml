@@ -1,0 +1,54 @@
+# Main collection, batch 2: remaining 2025 MPL Indonesia stream VODs (spam-densest source in batch 1)
+# plus a retry of RXiBEamHhxs (processingFailure in batch 1). Selected 2026-11-18.
+
+collection:
+  max_comments_per_video: 500
+  order: relevance
+  include_replies: all
+
+videos:
+  - video_id: RXiBEamHhxs
+    channel_type: gaming
+    note: "Dereame, published 2026-08-27, retry after processingFailure"
+  # MPL ID S15 playoffs (June 2025)
+  - video_id: MKUEuGqsoMk
+    channel_type: gaming
+    note: "MPL ID S15 playoffs day 1, published 2025-06-11"
+  - video_id: RFa7422SoIo
+    channel_type: gaming
+    note: "MPL ID S15 playoffs day 2, published 2025-06-12"
+  - video_id: 9MUY_m7PyQQ
+    channel_type: gaming
+    note: "MPL ID S15 playoffs day 4, published 2025-06-14"
+  # MPL ID S16 playoffs (Oct-Nov 2025)
+  - video_id: fe5imtlslnc
+    channel_type: gaming
+    note: "MPL ID S16 playoffs day 1, published 2025-10-29"
+  - video_id: KnOfYaPMp3o
+    channel_type: gaming
+    note: "MPL ID S16 playoffs day 2, published 2025-10-30"
+  - video_id: d9Em6EWMiL0
+    channel_type: gaming
+    note: "MPL ID S16 playoffs day 4, published 2025-11-01"
+  # MPL ID S16 regular season (Aug-Oct 2025)
+  - video_id: 6oSahJlD-gg
+    channel_type: gaming
+    note: "MPL ID S16 RS week 1 day 2, published 2025-08-23"
+  - video_id: yzTSlI24Tes
+    channel_type: gaming
+    note: "MPL ID S16 RS week 1 day 3, published 2025-08-24"
+  - video_id: TbMKvdhQ7y8
+    channel_type: gaming
+    note: "MPL ID S16 RS week 4 day 3, published 2025-09-14"
+  - video_id: WX5Woior0VY
+    channel_type: gaming
+    note: "MPL ID S16 RS week 5 day 1, published 2025-09-19"
+  - video_id: m9dENbwjwUY
+    channel_type: gaming
+    note: "MPL ID S16 RS week 6 day 2, published 2025-09-27"
+  - video_id: 0AmdEmcDe3c
+    channel_type: gaming
+    note: "MPL ID S16 RS week 8 day 3, published 2025-10-12"
+  - video_id: kT_9oiUIuAQ
+    channel_type: gaming
+    note: "MPL ID S16 RS week 9 day 2, published 2025-10-18"

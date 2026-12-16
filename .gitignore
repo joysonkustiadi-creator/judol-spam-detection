@@ -1,0 +1,39 @@
+# Secrets
+.env
+
+# Comment text must never be committed (YouTube 30-day storage rule)
+data/raw/*
+data/labeling/*
+!data/raw/.gitkeep
+!data/labeling/.gitkeep
+
+# Collection log is fine to commit; summaries contain aggregates only
+# logs/*.md and logs/collection_log.csv are kept on purpose
+
+# Python / notebooks / models
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+/models/
+results/models/
+checkpoints/
+*.pt
+*.bin
+*.safetensors
+
+external/
+
+# Real held-out gambling site names: keep private
+configs/heldout_sites.txt
+
+# Merged dataset and splits contain comment text
+data/processed/*
+
+# Colab upload bundle and error examples contain comment text
+colab_bundle.zip
+indobert_*.zip
+
+# Refresh log holds comment IDs linked to labels (YouTube API data): keep local
+logs/refresh_log.csv

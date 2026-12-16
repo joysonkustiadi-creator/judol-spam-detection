@@ -1,0 +1,56 @@
+# Pilot video shortlist.
+# Fill in real video IDs (the part after "v=" in a YouTube URL).
+# channel_type must be one of: gaming, news, entertainment, regional, government, other
+# Aim for at least 5 channel types and 10-15 videos in total.
+
+collection:
+  max_comments_per_video: 500   # top-level threads per video (1 quota unit per 100)
+  order: relevance
+  include_replies: all
+
+videos:
+  - video_id: dwAZ59MCDrg
+    channel_type: gaming
+    note: "search ID 2025-05, Gaming #5, published 2025-05-09"
+  - video_id: 8qKZQoYoW2k
+    channel_type: gaming
+    note: "search ID 2025-05, Gaming #16, published 2025-05-07, free fire"
+  - video_id: GzdVfsz9Z_M
+    channel_type: gaming
+    note: "search ID 2025-05, Gaming #32, published 2025-05-16, free fire"
+  - video_id: FtW8d9PUOe4
+    channel_type: gaming
+    note: "search ID 2025-05, Gaming #23, published 2025-05-04, minecraft"
+  - video_id: R_pEakK1ANo
+    channel_type: gaming
+    note: "search ID 2025-05, Gaming #24, published 2025-05-15, minecraft"
+  - video_id: 9FTdfCEtHWo
+    channel_type: gaming
+    note: "search ID 2025-05, Gaming #39, published 2025-05-22"
+  - video_id: pexwdj7T6uo
+    channel_type: gaming
+    note: "search ID 2025-05, Gaming #44, published 2025-05-09, minecraft"
+  - video_id: ka8nGWLA-MA
+    channel_type: gaming
+    note: "search ID 2025-05, Gaming #50, published 2025-05-14, minecraft"
+  - video_id: BFo5bNzrCRk
+    channel_type: gaming
+    note: "search ID 2025-05, mobile legends #1, published 2025-05-02, official channel"
+  - video_id: E3tQ4cGUP3k
+    channel_type: gaming
+    note: "search ID 2025-05, mobile legends #2, published 2025-05-14"
+  - video_id: wxJw-tqx8ag
+    channel_type: gaming
+    note: "search ID 2025-05, mobile legends #3, published 2025-05-16"
+  - video_id: u5T1AEYy7Jo
+    channel_type: gaming
+    note: "search ID 2025-05, mobile legends #5, published 2025-05-22"
+  - video_id: ZHUXYxfMq9s
+    channel_type: gaming
+    note: "search ID 2025-05, mobile legends #7, published 2025-05-24"
+  - video_id: CvcUzibyKcE
+    channel_type: gaming
+    note: "search ID 2025-05, mobile legends #8, published 2025-05-19, esports"
+  - video_id: Wsq9aMigXDw
+    channel_type: gaming
+    note: "search ID 2025-05, mobile legends #9, published 2025-05-07"

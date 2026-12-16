@@ -1,0 +1,67 @@
+# Main collection, batch 3 (selected 2026-11-18).
+# Batches 1-2 showed spam concentrated in MPL ID S15 (March-June 2025): JD90VKEJx1E 17,
+# MKUEuGqsoMk 8, 9MUY_m7PyQQ 4 candidates, mostly one gambling-site campaign also seen in
+# Santika et al. (May 2025). So this batch takes the rest of S15, plus a small sample of
+# S14 and S13 (2024) to test whether older seasons are also spam-dense.
+
+collection:
+  max_comments_per_video: 500
+  order: relevance
+  include_replies: all
+
+videos:
+  # --- MPL ID S15 regular season streams, Mar-May 2025 (18) ---
+  - {video_id: gapV5LczJKw, channel_type: gaming, note: "MPL ID S15 RS W1 D1, 2025-03-07"}
+  - {video_id: LwGmYcuUXlw, channel_type: gaming, note: "MPL ID S15 RS W1 D2, 2025-03-08"}
+  - {video_id: Nc23XBFFU68, channel_type: gaming, note: "MPL ID S15 RS W1 D3, 2025-03-09"}
+  - {video_id: 2oKcdQe7qgw, channel_type: gaming, note: "MPL ID S15 RS W2 D1, 2025-03-14"}
+  - {video_id: 2u9nTg3FV7g, channel_type: gaming, note: "MPL ID S15 RS W2 D2, 2025-03-15"}
+  - {video_id: UQ91PgK0uxA, channel_type: gaming, note: "MPL ID S15 RS W2 D3, 2025-03-16"}
+  - {video_id: txNrA3WLhgI, channel_type: gaming, note: "MPL ID S15 RS W3 D1, 2025-03-21"}
+  - {video_id: E2XrbD35Ud8, channel_type: gaming, note: "MPL ID S15 RS W3 D2, 2025-03-22"}
+  - {video_id: lVO022y3mag, channel_type: gaming, note: "MPL ID S15 RS W4 D3, 2025-04-20"}
+  - {video_id: 4_TS5eMZXDw, channel_type: gaming, note: "MPL ID S15 RS W5 D1, 2025-04-25"}
+  - {video_id: I2DRcE_GkB8, channel_type: gaming, note: "MPL ID S15 RS W6 D2, 2025-05-03"}
+  - {video_id: JGzAgA1Igkw, channel_type: gaming, note: "MPL ID S15 RS W6 D3, 2025-05-04"}
+  - {video_id: mcEROr-phX0, channel_type: gaming, note: "MPL ID S15 RS W7 D2, 2025-05-10"}
+  - {video_id: yTPp8psySEU, channel_type: gaming, note: "MPL ID S15 RS W7 D3, 2025-05-11"}
+  - {video_id: tNaWW-h89dA, channel_type: gaming, note: "MPL ID S15 RS W8 D2, 2025-05-17"}
+  - {video_id: BdRYz5vaRZY, channel_type: gaming, note: "MPL ID S15 RS W8 D3, 2025-05-18"}
+  - {video_id: TzRARfO6gek, channel_type: gaming, note: "MPL ID S15 RS W9 D2, 2025-05-24"}
+  - {video_id: prW8sLJVKgE, channel_type: gaming, note: "MPL ID S15 RS W9 D3, 2025-05-25"}
+
+  # --- MPL ID S15 match uploads and highlight shorts, MPL Indonesia channel (11) ---
+  - {video_id: S5aLB0k1Hkw, channel_type: gaming, note: "MPL ID S15 grand finals game 7, 2025-06-15"}
+  - {video_id: uUwuVMFwa9s, channel_type: gaming, note: "MPL ID S15 RRQ vs ONIC W1D2 game, 2025-03-08"}
+  - {video_id: E_r0aOyDelg, channel_type: gaming, note: "MPL ID S15 RRQ vs ONIC W1D2 game, 2025-03-08"}
+  - {video_id: XZ-XqYc3Zo0, channel_type: gaming, note: "MPL ID S15 highlight short, 2025-06-14"}
+  - {video_id: iNfPOebr6f0, channel_type: gaming, note: "MPL ID S15 highlight short, 2025-04-20"}
+  - {video_id: 9U35hjXjeOM, channel_type: gaming, note: "MPL ID S15 highlight short, 2025-04-12"}
+  - {video_id: KHqqvzoFBn8, channel_type: gaming, note: "MPL ID S15 highlight short, 2025-05-04"}
+  - {video_id: io8AMuMAZFU, channel_type: gaming, note: "MPL ID S15 highlight short, 2025-06-12"}
+  - {video_id: NjD96D388FQ, channel_type: gaming, note: "MPL ID S15 highlight short, 2025-05-10"}
+  - {video_id: OCQNHhSZwI0, channel_type: gaming, note: "MPL ID S15 highlight short, 2025-03-16"}
+  - {video_id: Nj48xXZ2pdc, channel_type: gaming, note: "MPL ID S15 highlight short, 2025-04-26"}
+
+  # --- S15 coverage by other Indonesian creators (7) ---
+  - {video_id: HNtNoadkI1w, channel_type: gaming, note: "akmj.mp4 S15 EXE, 2025-03-28"}
+  - {video_id: es2DpryNd6w, channel_type: gaming, note: "akmj.mp4 S15 EXE, 2025-05-17"}
+  - {video_id: ODCth5k3EWo, channel_type: gaming, note: "akmj.mp4 S15 EXE, 2025-06-11"}
+  - {video_id: oqx7DDbShyE, channel_type: gaming, note: "Drazen Kanzen S15 EXE, 2025-05-06"}
+  - {video_id: ExhUmwE9ifg, channel_type: gaming, note: "HEROISGOD S15 grand final analysis, 2025-06-24"}
+  - {video_id: jl6wplNm69A, channel_type: gaming, note: "DensPlay S15 short, 2025-04-21"}
+  - {video_id: ka4UmAlvOAQ, channel_type: gaming, note: "R7 Tatsumaki S15 grand final, 2025-06-15"}
+
+  # --- Test sample: MPL ID S14, Aug-Oct 2024 (5) ---
+  - {video_id: 5SfrVGoRgjs, channel_type: gaming, note: "MPL ID S14 grand finals, 2024-10-27"}
+  - {video_id: -rnzqFkm2hg, channel_type: gaming, note: "MPL ID S14 playoffs D1, 2024-10-23"}
+  - {video_id: H9t_K_mMQgg, channel_type: gaming, note: "MPL ID S14 playoffs D3, 2024-10-25"}
+  - {video_id: epnC7Fwwd-E, channel_type: gaming, note: "MPL ID S14 ONIC vs RRQ game, 2024-09-14"}
+  - {video_id: 9_q1-FyEkgQ, channel_type: gaming, note: "MPL ID S14 Liquid vs RRQ game, 2024-10-05"}
+
+  # --- Test sample: MPL ID S13, Mar-Jun 2024 (5) ---
+  - {video_id: GC4CmToW0d0, channel_type: gaming, note: "MPL ID S13 grand finals, 2024-06-09"}
+  - {video_id: nSmWhomhBkI, channel_type: gaming, note: "MPL ID S13 playoffs D1, 2024-06-05"}
+  - {video_id: ePRKbd3lmeY, channel_type: gaming, note: "MPL ID S13 playoffs D2, 2024-06-06"}
+  - {video_id: WjA0xu5j0eA, channel_type: gaming, note: "MPL ID S13 playoffs D3, 2024-06-07"}
+  - {video_id: EGCzQg8bRaM, channel_type: gaming, note: "DensPlay S13 playoffs short, 2024-06-24"}

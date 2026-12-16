@@ -1,0 +1,128 @@
+# Main collection, batch 1: Mobile Legends and esports (where scouting found most spam).
+# Selected 2026-11-18 from search results (published 2025-06-01 .. 2026-11-18).
+# Excluded: non-Indonesian channels (Indian/Hindi, Russian, LoL, CS, Spanish), videos already
+# collected in the scouting runs, and channels aimed at children.
+# MPL Indonesia is capped at 18 videos so one channel does not dominate the dataset.
+
+collection:
+  max_comments_per_video: 500
+  order: relevance
+  include_replies: all
+
+videos:
+  # --- Indonesian Mobile Legends creators (14) ---
+  - video_id: qdUMiUcA9mU
+    channel_type: gaming
+    note: "Kiu Gamerz, published 2026-03-24"
+  - video_id: cD7jXxQg8mw
+    channel_type: gaming
+    note: "Kiu Gamerz, published 2026-03-11"
+  - video_id: yTZYeYWBepE
+    channel_type: gaming
+    note: "Kiu Gamerz, published 2026-09-05"
+  - video_id: EEsEYfcTDSY
+    channel_type: gaming
+    note: "Kadek Bayu Gaming, published 2026-04-24"
+  - video_id: 6GeiYZcntaE
+    channel_type: gaming
+    note: "Bainsky, published 2026-03-25"
+  - video_id: ZTb-NjNZngA
+    channel_type: gaming
+    note: "Bainsky, published 2025-09-19"
+  - video_id: gQVw7sxjRvI
+    channel_type: gaming
+    note: "KangDimas TV, published 2025-08-17"
+  - video_id: DOqVv0oZcU8
+    channel_type: gaming
+    note: "RIJEKKK, published 2026-07-24"
+  - video_id: TWmjzkaCj8k
+    channel_type: gaming
+    note: "Dereame, published 2025-06-02"
+  - video_id: RXiBEamHhxs
+    channel_type: gaming
+    note: "Dereame, published 2026-08-27"
+  - video_id: KFZrnDD7nMQ
+    channel_type: gaming
+    note: "Joyboyy, published 2026-09-16"
+  - video_id: 6f7JAWaRKQ8
+    channel_type: gaming
+    note: "Mengare IT, published 2025-11-20"
+  - video_id: AZ0iHj0MYbk
+    channel_type: gaming
+    note: "Dunia Games, published 2025-09-26, shorts"
+  - video_id: 1Z11bwJNQJ0
+    channel_type: gaming
+    note: "Swan Edit, published 2026-08-27"
+
+  # --- Official / international channels with Indonesian audiences (5) ---
+  - video_id: dNGem1fY-W4
+    channel_type: gaming
+    note: "MLBB official, published 2026-03-21, multilingual comments"
+  - video_id: iMos2bL7idM
+    channel_type: gaming
+    note: "MLBB official, M7 theme song, published 2026-01-02, multilingual comments"
+  - video_id: m8RyA0KlNRg
+    channel_type: gaming
+    note: "MLBB official, 10th anniversary, published 2026-09-16, multilingual comments"
+  - video_id: p79cGGXlCYc
+    channel_type: gaming
+    note: "Esports World Cup, MLBB short, published 2026-07-30, multilingual comments"
+  - video_id: -aSGSxSS1RM
+    channel_type: gaming
+    note: "FF Esports ID, Free Fire, published 2025-08-23"
+
+  # --- MPL Indonesia stream VODs, spread over seasons (18) ---
+  - video_id: 8wOi4vseeKM
+    channel_type: gaming
+    note: "MPL ID S15 grand finals, published 2025-06-15"
+  - video_id: JD90VKEJx1E
+    channel_type: gaming
+    note: "MPL ID S15 playoffs day 3, published 2025-06-13"
+  - video_id: kxOQKzUif4I
+    channel_type: gaming
+    note: "MPL ID S16 grand finals, published 2025-11-02"
+  - video_id: Jek15UnazaM
+    channel_type: gaming
+    note: "MPL ID S16 playoffs day 3, published 2025-10-31"
+  - video_id: OSkjAHmqR1Q
+    channel_type: gaming
+    note: "MPL ID S16 regular season, published 2025-09-06"
+  - video_id: s6oRVIeCJCs
+    channel_type: gaming
+    note: "MPL ID S16 regular season, published 2025-10-19"
+  - video_id: Ec7aIzTts5o
+    channel_type: gaming
+    note: "MPL ID S16 regular season, published 2025-10-11"
+  - video_id: PiZ60dvlUAE
+    channel_type: gaming
+    note: "MPL ID S16 regular season, published 2025-10-04"
+  - video_id: cQIz9A5S2jU
+    channel_type: gaming
+    note: "M7 World Championship knockout day 5 (ID), published 2026-01-24"
+  - video_id: 4qmGkos9xF8
+    channel_type: gaming
+    note: "M7 World Championship grand finals (ID), published 2026-01-25"
+  - video_id: u7dLw-qpMMM
+    channel_type: gaming
+    note: "MPL ID S17 grand finals, published 2026-06-14"
+  - video_id: helAUN0t8xE
+    channel_type: gaming
+    note: "MPL ID S17 regular season, published 2026-03-29"
+  - video_id: TBMNZULacZI
+    channel_type: gaming
+    note: "MPL ID S17 regular season, published 2026-05-02"
+  - video_id: pSkuFDZHv44
+    channel_type: gaming
+    note: "MPL ID S17 regular season, published 2026-05-16"
+  - video_id: nRDkkpScTF4
+    channel_type: gaming
+    note: "MPL ID S18 grand finals, published 2026-11-08"
+  - video_id: rWYOyl_4LkY
+    channel_type: gaming
+    note: "Asian Games 2026 day 2 (ID), published 2026-09-30"
+  - video_id: MfUXR7E5Sow
+    channel_type: gaming
+    note: "Asian Games 2026 last day (ID), published 2026-10-01"
+  - video_id: adWOBWSgUc4
+    channel_type: gaming
+    note: "MSC at EWC knockout day 3 (ID), published 2026-07-31"
