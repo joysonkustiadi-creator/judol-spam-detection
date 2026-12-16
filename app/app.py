@@ -51,6 +51,30 @@ FLAG_TEXT = {
 }
 
 
+# ---------------- settings & model download ----------------
+def setting(name):
+    """Read a setting from the environment / .env (local) or Streamlit secrets (cloud)."""
+    if os.getenv(name):
+        return os.getenv(name)
+    try:
+        return st.secrets.get(name)
+    except Exception:          # no secrets file when running locally
+        return None
+
+
+@st.cache_resource(show_spinner="Downloading the trained models (first start only)...")
+def ensure_models():
+    """On a cloud deployment the weights are not in the GitHub repo (too large, git-ignored).
+    If HF_MODEL_REPO is set and the models are missing, download them from the Hugging Face Hub
+    into results/models/. Locally, with the models already present, this does nothing."""
+    repo = setting("HF_MODEL_REPO")
+    if not repo or (MODELS / "indobert_norm" / "threshold.txt").exists():
+        return
+    from huggingface_hub import snapshot_download
+    snapshot_download(repo_id=repo, local_dir=MODELS, token=setting("HF_TOKEN"),
+                      allow_patterns=["indobert_norm/*", "char_cnn.pt", "tfidf_lr.pkl"])
+
+
 # ---------------- model loading ----------------
 @st.cache_resource
 def load_model(name):
@@ -163,6 +187,7 @@ st.title("Judol spam moderation assistant")
 st.caption("Flags Indonesian YouTube comments that promote online gambling (judi online). "
            "It ranks comments for a human moderator; it does not delete anything by itself.")
 
+ensure_models()
 models = available_models()
 if not models:
     st.error("No trained model found in results/models/. Run `python -m src.models.run_all` first.")
@@ -221,11 +246,11 @@ with tab2:
 with tab3:
     from dotenv import load_dotenv
     load_dotenv(ROOT / ".env")
-    key = os.getenv("YOUTUBE_API_KEY")
+    key = setting("YOUTUBE_API_KEY")
     vid = st.text_input("YouTube video ID (the part after watch?v=)")
     limit = st.number_input("Max comments", 50, 1000, 300, 50)
     if not key:
-        st.warning("Add YOUTUBE_API_KEY to .env to use this tab.")
+        st.warning("Add YOUTUBE_API_KEY to .env (local) or to the app's secrets (cloud) to use this tab.")
     elif st.button("Fetch and score", type="primary") and vid.strip():
         try:
             with st.spinner("Fetching comments..."):

@@ -1,5 +1,6 @@
 # Secrets
 .env
+.streamlit/secrets.toml
 
 # Comment text must never be committed (YouTube 30-day storage rule)
 data/raw/*

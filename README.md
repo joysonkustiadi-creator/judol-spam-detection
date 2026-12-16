@@ -36,6 +36,23 @@ Fill in `.env`:
 python -c "import zipfile,glob;z=zipfile.ZipFile('colab_bundle.zip','w');[z.write(f) for f in ['src/__init__.py','src/models/__init__.py','src/models/common.py','src/models/indobert.py']+glob.glob('data/processed/splits/*.csv')]"
 ```
 
+
+## Deployment (Streamlit Community Cloud)
+
+The model weights are not in this repo (too large). The deployed app downloads them from a
+Hugging Face model repo on first start (`ensure_models()` in `app/app.py`).
+
+1. Upload `results/models/indobert_norm/`, `results/models/char_cnn.pt` and
+   `results/models/tfidf_lr.pkl` to a Hugging Face model repo (same folder layout).
+2. On share.streamlit.io: New app -> this repo, branch `main`, main file `app/app.py`,
+   Python 3.13. Dependencies come from `app/requirements.txt` (CPU-only PyTorch).
+3. Advanced settings -> Secrets:
+   ```toml
+   HF_MODEL_REPO = "<hf-username>/judol-spam-models"
+   # HF_TOKEN = "hf_..."           # only if the model repo is private
+   # YOUTUBE_API_KEY = "AIza..."   # only to enable the "YouTube video" tab
+   ```
+
 ## Experiments
 
 | ID | Question | How |

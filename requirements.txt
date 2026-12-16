@@ -9,5 +9,5 @@ torch>=2.2
 matplotlib>=3.7
 tabulate>=0.9
 streamlit>=1.30
-# only needed if you put the fine-tuned IndoBERT into the app (training runs on Colab)
+# only needed if you put the fine-tuned IndoBERT into the app (training runs on Kaggle)
 transformers>=4.40

@@ -1,0 +1,14 @@
+# Dependencies for the DEPLOYED app (Streamlit Community Cloud uses this file because it sits
+# next to app.py). CPU-only PyTorch keeps the install small. Versions match requirements-lock.txt
+# so the pickled TF-IDF model and the IndoBERT checkpoint load exactly as they do locally.
+# For training/collection on your own machine use the root requirements.txt instead.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+transformers==5.27.0
+huggingface_hub
+scikit-learn==1.9.1
+numpy==2.5.5
+pandas==3.1.1
+streamlit==1.68.0
+python-dotenv>=1.0
+requests>=2.31
