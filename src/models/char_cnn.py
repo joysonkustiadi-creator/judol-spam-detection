@@ -14,7 +14,6 @@ Optimizer: AdamW, lr 1e-3, weight decay 1e-4, batch 64, up to 30 epochs, early s
 validation PR-AUC (patience 5). Characters are kept as written (raw Unicode), max 256 chars.
 """
 import argparse
-import json
 from collections import Counter
 
 import numpy as np

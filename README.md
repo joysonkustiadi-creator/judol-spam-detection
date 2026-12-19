@@ -5,6 +5,9 @@ Deep Learning Final Project (COMP6826001). It detects comments that promote onli
 collection → anonymization → human labeling → dataset and splits → models and experiments →
 moderation app.
 
+**Live app:** https://judol-spam-detection.streamlit.app/ (free hosting: if it has been idle it
+may take a minute to wake up and download the model).
+
 ## Setup
 
 ```bash
@@ -48,8 +51,8 @@ Hugging Face model repo on first start (`ensure_models()` in `app/app.py`).
    Python 3.13. Dependencies come from `app/requirements.txt` (CPU-only PyTorch).
 3. Advanced settings -> Secrets:
    ```toml
-   HF_MODEL_REPO = "<hf-username>/judol-spam-models"
-   # HF_TOKEN = "hf_..."           # only if the model repo is private
+   HF_MODEL_REPO = "JoyPro/judol-spam-models"
+   HF_TOKEN = "hf_..."             # Read token (the model repo is private)
    # YOUTUBE_API_KEY = "AIza..."   # only to enable the "YouTube video" tab
    ```
 

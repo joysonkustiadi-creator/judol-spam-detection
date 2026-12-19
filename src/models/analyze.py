@@ -12,7 +12,6 @@ Writes (NOT for git, contains comment text):
 """
 import json
 import pickle
-from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
@@ -23,7 +22,7 @@ import torch
 from sklearn.metrics import precision_recall_curve
 
 from src.models.char_cnn import CharCNN, MAX_LEN, predict
-from src.models.common import EVAL_SETS, RESULTS_DIR, load_split, normalize
+from src.models.common import RESULTS_DIR, load_split, normalize
 
 FIG = RESULTS_DIR / "figures"
 ROWS = [  # (experiment, run name, description)

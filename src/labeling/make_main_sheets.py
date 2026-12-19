@@ -26,7 +26,7 @@ from pathlib import Path
 import pandas as pd
 
 from src.collect.anonymize import anonymize_text
-from src.labeling.heuristics import is_hard_negative_candidate, score_frame, template_id
+from src.labeling.heuristics import is_hard_negative_candidate, score_frame
 from src.labeling.make_sheets import MAX_PER_TEMPLATE, OUT_DIR, RAW_DIR, load_raw, write_sheet
 
 DEFAULT_FULL_VIDEOS = ["NjD96D388FQ", "Nc23XBFFU68", "UQ91PgK0uxA"]

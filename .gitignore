@@ -38,3 +38,6 @@ indobert_*.zip
 
 # Refresh log holds comment IDs linked to labels (YouTube API data): keep local
 logs/refresh_log.csv
+
+# Slide images for the presentation (not part of the code)
+presentation_images/
