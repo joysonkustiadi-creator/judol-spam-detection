@@ -1,4 +1,4 @@
-"""Judol spam moderation assistant (Streamlit).
+"""Spot the Slot: judol spam moderation assistant (Streamlit).
 
 Run from the project folder:
     streamlit run app/app.py
@@ -182,8 +182,8 @@ def fetch_video_comments(video_id, api_key, limit):
 
 
 # ---------------- UI ----------------
-st.set_page_config(page_title="Judol Spam Moderation Assistant", layout="wide")
-st.title("Judol spam moderation assistant")
+st.set_page_config(page_title="Spot the Slot: Judol Spam Detection", layout="wide")
+st.title("Spot the Slot: Judol Spam Detection in Indonesian YouTube Comments")
 st.caption("Flags Indonesian YouTube comments that promote online gambling (judi online). "
            "It ranks comments for a human moderator; it does not delete anything by itself.")
 

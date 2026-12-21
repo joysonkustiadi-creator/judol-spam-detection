@@ -1,4 +1,4 @@
-# Judol Spam Detection in Indonesian YouTube Comments
+# Spot the Slot: Judol Spam Detection in Indonesian YouTube Comments
 
 Deep Learning Final Project (COMP6826001). It detects comments that promote online gambling
 (*judi online*, "judol") in Indonesian YouTube comments. The repo covers the whole pipeline:
