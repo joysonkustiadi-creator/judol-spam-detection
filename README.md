@@ -98,7 +98,9 @@ src/models/tfidf_lr.py       classical reference
 src/models/char_cnn.py       deep learning baseline + E2/E3/E4
 src/models/indobert.py       E1 (run on Kaggle GPU)
 src/models/analyze.py        comparison table, curves, error analysis
-app/app.py                   Streamlit moderation assistant
+app/app.py                   Streamlit entry point (page setup + navigation)
+app/shared.py                model loading, scoring, settings shared by the pages
+app/views/                   pages: moderation (the tool), about, results
 notebooks/indobert_kaggle.ipynb  runs indobert.py on Kaggle
 tests/smoke_test.py          offline end-to-end test with invented comments
 ```
